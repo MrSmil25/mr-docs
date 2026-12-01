@@ -1,0 +1,11 @@
+MR DOCS v2.0 — CARA UBAH JADI FILE .APK ANDROID (TANPA CODING)
+=================================================================
+1. Ekstrak file mr-docs-pwa.zip ini.
+2. Upload seluruh isi folder (index.html, manifest.json, sw.js, icon-192.png, icon-512.png, mr-docs-logo.svg) ke GitHub Pages atau Vercel (drag-and-drop folder di vercel.com/new atau netlify.com/drop).
+3. Salin URL HTTPS aplikasi Anda (misalnya: https://mr-docs.vercel.app).
+4. Buka https://www.pwabuilder.com -> tempel URL tersebut -> klik "Start".
+5. Klik "Package for Stores" -> pilih "Android" -> klik "Download Package".
+6. Anda akan langsung mendapatkan file .APK siap install di HP Android!
+
+Alternatif Instan (Tanpa Build APK):
+Buka URL HTTPS tersebut di Chrome Android -> tekan menu titik tiga -> pilih "Install App / Tambahkan ke Layar Utama". Aplikasi akan berjalan fullscreen layaknya aplikasi native.
